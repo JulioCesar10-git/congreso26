@@ -1,9 +1,10 @@
 from django.urls import path
 from . import views   
+from django.conf import settings
+from django.conf.urls.static import static
 
 urlpatterns = [
-    path('', views.home),
-    path('hello/', views.hello),
-    path('upper/<str:name>/', views.uppercase),
-    path('users/', views.users)
+    path('', views.home, name='home'),
 ]
+
+urlpatterns += static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT)
