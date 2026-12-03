@@ -14,8 +14,6 @@ class Classroom(models.Model):
         verbose_name = "Salón/Laboratorio"
         verbose_name_plural = "Salones/Laboratorios"
 
-class Instructor(models.Model):
-    pass
 
 class Workshop(models.Model):
 

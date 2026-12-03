@@ -19,7 +19,7 @@ header {
     align-items: center;
     justify-content: space-around;
     border-bottom: 1 px solid darkgray;
-
+    
     img {
         width: 80px;
     }
@@ -170,3 +170,13 @@ ul.errorlist {
   line-height: 1.4;
   text-align: left;
 }
+
+.helptext {
+    width: 10px;
+    height: 10px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: none;
+    color: transparent;
+}
+

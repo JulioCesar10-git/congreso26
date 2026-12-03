@@ -5,5 +5,12 @@
 {% block content %}
 <h1>{{ workshop.name }}</h1>
 <img src="{{ workshop.image.url }}" alt="" width="300px">
-<a href="" class="btn">Registrarme</a>
+
+{% if users.is_anthenticated %}
+<form action="{% url 'workshops:workshop_register' w.id %}"
+method="post">
+    {% csrf_token %}
+    <button type="submit" class="btn">Registrarme</button>
+</form>
+{% endif %}
 {% endblock %}
